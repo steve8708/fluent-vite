@@ -14,7 +14,7 @@ import {
   useTheme,
   ITheme,
 } from "@fluentui/react";
-import { UserEditModal } from "./UserEditModal";
+import UserEditModal from "./UserEditModal";
 
 interface IUser extends IObjectWithKey {
   key: string;

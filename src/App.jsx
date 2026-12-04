@@ -5,7 +5,7 @@ import Components from "./pages/Components";
 import Settings from "./pages/Settings";
 import Navigation from "./components/Navigation";
 
-import Users from "./pages/Users";import { FluentThemeProvider } from "./theme/ThemeProvider";
+import { Users } from "./pages/Users";import { FluentThemeProvider } from "./theme/ThemeProvider";
 import "./App.css";
 
 function App() {
