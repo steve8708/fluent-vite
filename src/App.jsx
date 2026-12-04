@@ -5,6 +5,7 @@ import Components from "./pages/Components";
 import Settings from "./pages/Settings";
 import { Users } from "./pages/Users";
 import Weather from "./pages/Weather";
+import Population from "./pages/Population";
 import Navigation from "./components/Navigation";
 
 import { FluentThemeProvider } from "./theme/ThemeProvider";
@@ -23,6 +24,7 @@ function App() {
             <Route path="/settings" element={<Settings />} />
             <Route path="/users" element={<Users />} />
             <Route path="/weather" element={<Weather />} />
+            <Route path="/population" element={<Population />} />
           </Routes>
         </main>
       </div>
