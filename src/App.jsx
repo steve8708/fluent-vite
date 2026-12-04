@@ -4,9 +4,10 @@ import About from "./pages/About";
 import Components from "./pages/Components";
 import Settings from "./pages/Settings";
 import Weather from "./pages/Weather";
+import { Users } from "./pages/Users";
 import Navigation from "./components/Navigation";
 
-import { FluentThemeProvider } from "./theme/ThemeProvider";
+import { Users } from "./pages/Users";import { FluentThemeProvider } from "./theme/ThemeProvider";
 import "./App.css";
 
 function App() {
@@ -20,11 +21,12 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/components" element={<Components />} />
             <Route path="/settings" element={<Settings />} />
+            <Route path="/users" element={<Users />} />
             <Route path="/weather" element={<Weather />} />
+            <Route path="/users" element={<Users />} />
           </Routes>
         </main>
-      </div>
-    </FluentThemeProvider>
+      </div>    </FluentThemeProvider>
   );
 }
 
